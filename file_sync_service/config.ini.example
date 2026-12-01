@@ -1,0 +1,6 @@
+[settings]
+local_path = sync_folder
+cloud_path = sync_project
+token =
+sync_period = 30
+log_path = sync.log
